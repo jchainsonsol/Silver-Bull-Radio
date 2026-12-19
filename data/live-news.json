@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T17:18:10.484312+00:00",
+  "updated": "2026-12-19T20:20:59.918242+00:00",
   "refresh_minutes": 5,
   "items": [
     {
@@ -7,12 +7,6 @@
       "source": "Crypto News",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBiS1Jxa2hUQzdUdGhEbFU2ZkpHNkQ4VDF6SkNXTk13RjQ1Q24xbjhKSGFuM3Z0NVViLVVGeDJvWERfTk0yYktnRHhTRFIydlNhakRVR0RYZzN0UjlmTWFLeDdqWE9PSk02YkVGaHFwU2tXSGJYNEE?oc=5",
       "published": "2026-12-19T06:09:00+00:00"
-    },
-    {
-      "headline": "BNB Chain and XRP Ledger Lead in 30-Day RWA Inflows as Solana and Ethereum Bleed - TradingView",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOM3oxUk9WYWZOSmx6Z3AtVVQxMFF2ZDBMNG4tVnBsWmd3Z1NYY3lKNUpSbGFsdlQwYTVkTE9nUUMyMVlDM0dfRjM2WWZjVTVPcjcwNkZnVjdhUENkT0NNVlBoTS1mQ0lMX3loNlJfaDFVRjd2eFdWbWQ0U2dVY3gtWUVobGZoemg1V0NlRmdaSjdOUXB1ai1PSjlRVExfcVdBMUFjTlh0RjU4NVljZThPMVRORGQzRTVyUEdlSURLVmdCbVZKN196eUM4ZE1oMWxmS3czVlM0QQ?oc=5",
-      "published": "2026-12-18T21:09:16+00:00"
     },
     {
       "headline": "SEC Waives Nasdaq\u2019s 30-Day Listing-Rule Delay for GraniteShares 3x Bitcoin and Ether ETFs - WEEX",
@@ -117,6 +111,12 @@
       "published": "2026-10-30T07:00:00+00:00"
     },
     {
+      "headline": "RWA Tokenization: How To Understand And Track Real-World Assets On-Chain - Arkham",
+      "source": "Arkham",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdWY1WmRramh2M0NzMmpkTVF0cEV4TmNUb28wVUd2UHB6UEw1WjNFendYYlR2OFp4SFRkSHg4NDlSbW1RYkhyQmFtMTdGdldmQVcxMm5xY2ZhNU1mcVVGMWRCUDB2UndqdEtIaGNXZXZRT3d1cllVaUUxY2ZIWlBQNGVMYm1uMFdKbjYyck1GWTdaX2lnQ1BxTkVZSk1kUQ?oc=5",
+      "published": "2026-10-27T07:00:00+00:00"
+    },
+    {
       "headline": "Polymarket US launches 5-minute crypto up or down markets - TradingView",
       "source": "TradingView",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbXc5b25uZ09iTnNMNDRxUjFtVzVfbUhDMllFanRwV3A1czcwMV8zRkFpSEV5b2dSaWJ5ZEFOMVY4WkZQM1dNNEU0eFQzRGI3QVRkdjFET0ZKakdXNUFyZDBxaHROVUVOczktVVhfQXFrVk9wU3FhN1g4dEtnSXZLTDJaUDZXSTlfQ2VHTkRlSUhPQ3dyWWdWaHIxMk1FTW43M3RVN1dybWNzTWJMUlZpeGw2eFpJcnU1TzdfTVN4UQ?oc=5",
@@ -126,12 +126,6 @@
       "headline": "What is RWA tokenization? - Convera",
       "source": "Convera",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ZV2NxNVZSd2lyOW1Ha0lFSnZFcHpIaDQ4ZlJiMDhYdWgyd01DdGZKb2R4bmNtZ3BRNy1jM3p3aFc1TEpNYVpQb05oWHk2VFZQQkRTTmhadU9CUWFaWndSejlyM2wzRVAtZXRsY2JmX01Tel9MWkUtRGtmVzE?oc=5",
-      "published": "2026-10-20T07:00:00+00:00"
-    },
-    {
-      "headline": "Why Bitcoin Collateral Needs Stablecoin Liquidity - www.circle.com",
-      "source": "www.circle.com",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWml6Rm5VNnAzcFcyMUhieHRVRkJiOTlZT3o0a09USGE3a0hlRmtzSXF3aVM4YjVIcml4d1Bzd19EV3VIS0RVbUtaeU5LY3VQTDVKd2o1b0FicmdzeklweHYzSkVpaGVyV0lpdHpZYW5hczVENmZUdlFCYmdta3p5NXJNRQ?oc=5",
       "published": "2026-10-20T07:00:00+00:00"
     },
     {
@@ -177,6 +171,12 @@
       "published": "2026-10-09T07:00:00+00:00"
     },
     {
+      "headline": "Thailand's SEC finalizes Bitcoin, Ether ETF rules with launch set for Oct. 16 - TradingView",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPT204TUc4cTN4ejFpQUxjVkVRZFBPVzl5TXVHT3BPOUp5RFRhOTdfbWZVNGRodl9NWjFDTWN5QnE1NHh5MFVTOVhISnE5emJIM2VpdGhuaHVCaFpqYVhFRFJ1MEN0MXluM0ZJdmxtczA2Z1lmWU1IQlNrYkpLSG5Cc0tUY1BWM2FHUTNYeHZlU2JDVTZtLTN3eDQxR0J3eVg2WkZPZjVoWXpKVzhpNG9vamJIMnB6TEo0RjAwOTQtaDhOZ1NRcUNvUUNObS15SXZtY0dNZjc4QQ?oc=5",
+      "published": "2026-10-08T07:00:00+00:00"
+    },
+    {
       "headline": "IMF: Tokenized Securities Market Quadruples - \uc870\uc120\uc77c\ubcf4",
       "source": "\uc870\uc120\uc77c\ubcf4",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaW91Rld6YWg3MkxoU29VT2o4OV85dkpTN0JTUU1ROG9QbVYtNWZkQ2ZlYUw0MDlBWlBaZkJ2U2lPMGd1QkZOaHFFVU84Uzd2aEU4NnpjaVZlSjNuNTFvMm80SF9BVG4tMU5DbHZSd2xrWnBLZ1BvX0F1SnRkbHFXY3EyOW1vUjJKV0o3bFRR?oc=5",
@@ -189,10 +189,10 @@
       "published": "2026-10-06T07:00:00+00:00"
     },
     {
-      "headline": "SEC Proposes New Rule for Investment Advisers to Hold Bitcoin for Clients: Which Coins Will See Over $100 Trillion in Managed Funds First? - 24/7 Wall St.",
-      "source": "24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPbWpJcTdmVXVPU1JCR09kZUVTMDRZRnhfNVd0SVZsbk0yM0xHWlNqMngwQm1LWWdOTFpEMnQxdkxwcDBqYlQ5RGlNLTlkN21WZk03RElKYWd1cG52UTRqYzdscktyNzdMb3Z0WTItcVN3YVRoOVFVOXRIYllhUEpoT2o1d3FCRE9YVlVXMHhNMlFaazRpRW1mNUFVNlhxTjRYalRvMU9mQ2dPcGNkUDBYUXVMU1pWdVFaYlFSXzJyU0hGaFVlX2FjV0lJaElvM2N3VUpLbXB3bVNDNlBFVkpBaUJ6YnV6eGNxSTdHX2Z1aGhTZFNZd2NDellqT2ZrNnJLREl5d0lxYk1QLUhvVlFSUWphVUZyWGlvbHExeXBGSQ?oc=5",
-      "published": "2026-10-01T07:00:00+00:00"
+      "headline": "RWA Tokenization in 2026: Tokenized Stocks Drive the Next Phase - The Block",
+      "source": "The Block",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNGtlLWZJanYxeC1WWFJYZ2tPX3VYM2lMLXhfYjRWaG9UZllnSmRySkRhUG5MR3kxNGFORnNFcFZFUG1jbWh1b2FQYWV3RUtsS0JSUnpkeGZnZkxOcXJ1MEN1VkJtX1U0UERJMzRHRFprQ2hJZmw0UVM5TEx6VnVnbmdfNEYxWWg1dWNxNFVVV1lPV3JmTFQ5S3h6dGExYWg4a3Brd3JfRVJkczFq?oc=5",
+      "published": "2026-10-05T16:47:24+00:00"
     },
     {
       "headline": "Best Altcoins to Buy in October 2026 Before the Next Crypto Rally - Bitcoin Foundation",
@@ -231,16 +231,16 @@
       "published": "2026-09-11T07:00:00+00:00"
     },
     {
-      "headline": "Brazil\u2019s Tokenization Push Accelerates With $2 Billion Credit Plan - BeInCrypto",
-      "source": "BeInCrypto",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3Y0VxeEJtN0tpVjlMdThMaEJSRXFEMGltQ2w0eUhGcUhuSHRuNWlDeXJrQVpORUU5MDJkTHUxS3NSNkFmV0I2SUpocXRsVTBGQnBrcGpNMVJZTWw2bnk3MjNaNkxxRkRWWG9WZFhXRXVCYWpV?oc=5",
-      "published": "2026-09-09T07:00:00+00:00"
-    },
-    {
       "headline": "Best RWA Tokenization Platforms in 2026: Who Is Winning the $30B+ Market? - Bitcoin Foundation",
       "source": "Bitcoin Foundation",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWXo1ZXg4S2pfTWFvT1VUdmwtb2ttOXZJcURkT05abzhmd1hJMmh4VVZUQjBkbFdIRGlHQ0VWM1B0OUJwRTNWN19IM3lLYkRIR29QX2NLMVc0ZFpOYzZFaXU1ZUFNVDVfaEFpNEttV3JSLWNPU083U0lVYzZ4RHJISDdvNlh6WmlRc0JrMWtTRWsxQQ?oc=5",
       "published": "2026-09-08T07:00:00+00:00"
+    },
+    {
+      "headline": "Charles Schwab Expands Crypto Platform Beyond Bitcoin And Ethereum - CryptoRank",
+      "source": "CryptoRank",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSWpBYS13REtaN0J1MS1OalljVy1nU1JicnBIRllEV195aEVFcVVRNmwwek5RU0NraWhfazJTb1l4WlZITWdoQWQ4YTNlcmZBYVlTWkFBRnRtdUtxQUc5WlE2a2p1bnFLRWh2SW9JcjBOdkJwQXFqN0phREhhcE8yOGNnMktYWDBLV01fZlZ6Q2xPWEVCTG1vXzRzYlhVbE8zQzZkbjBB?oc=5",
+      "published": "2026-08-31T07:00:00+00:00"
     }
   ]
 }
