@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T06:31:40.887501+00:00",
+  "updated": "2026-12-19T12:41:47.423792+00:00",
   "refresh_minutes": 5,
   "items": [
     {
@@ -7,6 +7,18 @@
       "source": "Crypto News",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBiS1Jxa2hUQzdUdGhEbFU2ZkpHNkQ4VDF6SkNXTk13RjQ1Q24xbjhKSGFuM3Z0NVViLVVGeDJvWERfTk0yYktnRHhTRFIydlNhakRVR0RYZzN0UjlmTWFLeDdqWE9PSk02YkVGaHFwU2tXSGJYNEE?oc=5",
       "published": "2026-12-19T06:09:00+00:00"
+    },
+    {
+      "headline": "The US Government Just Finalized a Rule Allowing Crypto in Retirement Plans. Here's What Crypto Investors Need to Know. - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZDBWU2hiRng0eGlaXzJfR3F6QkxHWmtSZG9UMThFbng4bkRQSlctRHNEektzVHlGVWh0a0gyaXZtcThkNmVOSFMweGdSTzVPZkNKaXBNTFlmbXlXd29wR1E3WllWNUF1a0tzRHpqbXBoc1lYeWc2UlEtcFBiaHlDcWNpQ2ZIN0xIT3JpX2V6T0dGdUpKSzBwN0JoQ3k2WWs?oc=5",
+      "published": "2026-12-19T03:50:00+00:00"
+    },
+    {
+      "headline": "The US Government Just Finalized a Rule Allowing Crypto in Retirement Plans. Here's What Crypto Investors Need to Know. - The Motley Fool",
+      "source": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNSjlILUtWVEdsUklvNS1WeVhUcGdoMmhhcFVOUTIxdUxVVGVTUnBqSGozbmxMYXYzN2hUcE9jdnJyN1BucmpQMjE2cEctU3RGTDg5QkhqQ09RM3Q2ZUFLNWNaaGRyeC14UE5vamVabGFCM2xQM3FydkNPQTRoTnBxZ20yVWFfbTVCOEJkWG44NVlUdmwxejVTRGRBN29nMmQ0TktYQmR1SmE2WVQtbC1IeUxZRTk2Q2wwWF9rYnBKcVl3TUJiaDFpcGpLV3ltUmM5RS1FVnR5VHpRQTU5MTZ0bGt0alZPUUc4LW9IcGVtdWY?oc=5",
+      "published": "2026-12-19T03:30:00+00:00"
     },
     {
       "headline": "BNB Chain and XRP Ledger Lead in 30-Day RWA Inflows as Solana and Ethereum Bleed - TradingView",
@@ -33,16 +45,16 @@
       "published": "2026-12-18T12:10:05+00:00"
     },
     {
+      "headline": "Crypto ETFs could struggle for inflows in 2027 as encryption risks loom, Citi says - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSzJlT2lmUTR2bkZMcUxhV0RpNHJNZHpVblJpVTVBM0RYZGsteml5dmJ0U3o1LW5fUkV0WUpxYVEtVHY4MnNFaGU0UmZoWlNnRF9aQ3Bsc1p6bzR2czBmX2pfWVpjeDZmUDM2QUNXRFRmbHZfdWt1eWkxM25QbzI0Q3FDOXJCWVZVenRMczNpb2E5X3I5REhDYzlGbzdlTDZlajVPUXk1SVFDbU92cHhnSEFxSzcyamFZclRnbWRBbkxKUQ?oc=5",
+      "published": "2026-12-18T09:09:16+00:00"
+    },
+    {
       "headline": "What's Moving in Crypto: Bitcoin Reclaims $45,000, Ethereum Powers Up on SEC Clarity - TradingView",
       "source": "TradingView",
       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdEwwclhycmxENktQdmRiTEYtc0pmRnBrREJ5NWNyTlNERXh4YWVjSkRjRFhmOVdmSWFwX3JJSUdCbXhuNUdLQW1rY2NudTlINFRIVHFwNmx5c212cUEtN1lJNC1uNWIzMXZyTk5mMU1JRU9mend3SW5XTjJiS2VMbHc4OWRZZjNkcG1FY19nR3BwWkk2MXVNTlhrdmtZTHJydjdTY21GUWNSVl9zT2xzeEFQTDRIR1ljN3ZPYk83UzEyTUdaaEttbzE4WXlkcWZZWU1KcDM1Nk5UNWM?oc=5",
       "published": "2026-12-18T08:47:04+00:00"
-    },
-    {
-      "headline": "Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development - The Motley Fool",
-      "source": "The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNcjJHTGpwanJ4eGpUU2hKYk56Yk9ZQ2lwQ090X19FalM2QXo1WkN6S0Q2bExlVVhPWm1WNHhrTWJZeG15SklIZFFadlRORTlGSElseFpzX1o5eXZiNkZqT3VJSXdOUXVPMjNBTDhYck44a2JNZnZwZWxxQ0p5UlJLSlFyUzl0ZFZJVVRPN1VaakhSUV9iRmptUnVsbUJUQ05GcXh1T3k1SWhBbHNtY2Z2WDBtT0ViTTFSUUFibDF0R2NrZndKTmswQTdOeTVGc0NvZWxzOXFn?oc=5",
-      "published": "2026-12-17T22:44:06+00:00"
     },
     {
       "headline": "WisdomTree gets SEC staff no-action letter for tokenized ETF proposal - Crypto Briefing",
@@ -55,18 +67,6 @@
       "source": "TradingView",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVDF5eFNvWXJ6Y1A4ZkVuSUFIVGpjOC0yVV9pQU1fNF8tLUZjdkhIX3Yza2k1cUFZVGVOU0dzdllaSjM4RzdrTW10bWVad1ZydUVQb0g4eE5XN2c5b09qX0xadWpRQl9xVjZldGJHc3N2TkxnNVg1c2NkM1p0SjRfTC1oQXFXOGZWaE9Ra3Ezb1VkWkpVV2twblpOdVM1RUU3ZlBrcjhBSlExS3hFNU1mT1hnVnFtTTRGaDZGM3FJUGFoMW5fZFZxek1hS29maVE?oc=5",
       "published": "2026-12-17T13:13:17+00:00"
-    },
-    {
-      "headline": "SEC Staff Opens Door to $16T ETF Market Moving Onchain With WisdomTree Letter - Bitcoin News",
-      "source": "Bitcoin News",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdkNrdEFfUmJJd1RfWkE3MThMMzNFVnpzeDNzVlBodll0OHBYRzhzX24tc2Nickp2Y041LTMxeENhb2lvS0g4WHZvV2VWUFJKZldJN0xfNmthdkhRR1hSSF9iMTZxZkhkTTVGT0U4UzlIV1FYbEVRekJVUVgycGlZRThLdkEzY1EtU05yZ3JIOFFKb0NqTVVqSVl2MlVFV09hZUc4VE9SNm81eUxZVG9yeEZTUTZrZw?oc=5",
-      "published": "2026-12-16T03:30:00+00:00"
-    },
-    {
-      "headline": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF - CNBC",
-      "source": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPY0JjdXVveFFGVEpBeElJM1hVZktRYXp5RTl0QU5HVXpNSVVLUmJjTEZ2YmpQSjlYOU5KRkM0VktWQnliUHhfenJnOVFTSzM4bVRDVTdjSFZFTERyb1VaSUNDZDhNTGhFZkduVHZFYjgta2FoSEx0Yk1fNzctaUxXa1Nfa2s0aWN1NmfSAY8BQVVfeXFMT0d6TUY2a3UzMG5wMXRQa0hMajVJS1ZFSHVYVU5GUlZfaGc3WVRqQVI1RFJCTW1oeWZKMzMtRUZFRUZCUVJreTNIbjdwUmk0QkdBSjFoOUNSMFlKbEstWU54Q2pPSzRzMmJudEozaFRGZ0RhLTFnMFpWbGY1NGozdGtQYkhTQWpLeG5jVEdPbEk?oc=5",
-      "published": "2026-12-15T21:48:00+00:00"
     },
     {
       "headline": "RWA tokenization: Who is making money and which crypto projects stand to gain? - www.tmgm.com",
@@ -141,12 +141,6 @@
       "published": "2026-10-30T07:00:00+00:00"
     },
     {
-      "headline": "RWA Tokenization: How To Understand And Track Real-World Assets On-Chain - Arkham",
-      "source": "Arkham",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdWY1WmRramh2M0NzMmpkTVF0cEV4TmNUb28wVUd2UHB6UEw1WjNFendYYlR2OFp4SFRkSHg4NDlSbW1RYkhyQmFtMTdGdldmQVcxMm5xY2ZhNU1mcVVGMWRCUDB2UndqdEtIaGNXZXZRT3d1cllVaUUxY2ZIWlBQNGVMYm1uMFdKbjYyck1GWTdaX2lnQ1BxTkVZSk1kUQ?oc=5",
-      "published": "2026-10-27T07:00:00+00:00"
-    },
-    {
       "headline": "Polymarket US launches 5-minute crypto up or down markets - TradingView",
       "source": "TradingView",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbXc5b25uZ09iTnNMNDRxUjFtVzVfbUhDMllFanRwV3A1czcwMV8zRkFpSEV5b2dSaWJ5ZEFOMVY4WkZQM1dNNEU0eFQzRGI3QVRkdjFET0ZKakdXNUFyZDBxaHROVUVOczktVVhfQXFrVk9wU3FhN1g4dEtnSXZLTDJaUDZXSTlfQ2VHTkRlSUhPQ3dyWWdWaHIxMk1FTW43M3RVN1dybWNzTWJMUlZpeGw2eFpJcnU1TzdfTVN4UQ?oc=5",
@@ -187,6 +181,12 @@
       "source": "CoinDesk",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQRGJzalRVVTY0Uy1LMjFmZ29BTC05TTdKX2VWdnhRd09VdHFSUTIzemJwRGVkd2xDMW9Ma0x4Yl95UDFMZjE4Z1djcTlUendOVW9oUEZWcEw1MlZseFR2Mm5PWDlNcHFYVzJtQm9PaGZYeGJIb2V1cjZ5Z0plc2ZHNjlfNncwYW84RUlUSkcwNUdydDgwV2ZxZnZQZ0hQaG5zU0dWQ2dB?oc=5",
       "published": "2026-10-09T07:00:00+00:00"
+    },
+    {
+      "headline": "IMF: Tokenized Securities Market Quadruples - \uc870\uc120\uc77c\ubcf4",
+      "source": "\uc870\uc120\uc77c\ubcf4",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaW91Rld6YWg3MkxoU29VT2o4OV85dkpTN0JTUU1ROG9QbVYtNWZkQ2ZlYUw0MDlBWlBaZkJ2U2lPMGd1QkZOaHFFVU84Uzd2aEU4NnpjaVZlSjNuNTFvMm80SF9BVG4tMU5DbHZSd2xrWnBLZ1BvX0F1SnRkbHFXY3EyOW1vUjJKV0o3bFRR?oc=5",
+      "published": "2026-10-08T07:00:00+00:00"
     },
     {
       "headline": "RWA Tokenization in 2026: Tokenized Stocks Drive the Next Phase - The Block",
