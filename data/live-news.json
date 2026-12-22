@@ -1,12 +1,24 @@
 {
-  "updated": "2026-12-22T03:31:38.168561+00:00",
+  "updated": "2026-12-22T10:42:01.711099+00:00",
   "refresh_minutes": 5,
   "items": [
+    {
+      "headline": "SEC Moves to Repeal 21-Year-Old Rule, Opening a New Chapter for Tokenized Stocks - Kriptofoni",
+      "source": "Kriptofoni",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOW5oUG50YmwtY1RxWG1MbU9TRzR0ZU14anZNVTB2Ynp4VTlMc0k4VXRKZjdlWnI4b25VMzBRazZEdmlFVkcwcjR6MHVrb3dZMU9MdUswT1VjTjdXMjJOSXVPZFNEMXlVMWw2bmUyS1g5YjBkc1o0WXUtaDZsRzhOX3F3?oc=5",
+      "published": "2026-12-21T16:55:00+00:00"
+    },
     {
       "headline": "Four New SEC and CFTC Commissioners Were Confirmed. What Could Change for Crypto? - 24/7 Wall St.",
       "source": "24/7 Wall St.",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNelBQUlBCaG9jSVhZaEY4dmQ5cjUyanFIR01wdVRJSjVVVFRMcmkxdERpUzJLQ2xndVM0anhvUnNVdkFoU1dtdENQVXNnV2cwOVdjRGczV0hrUzVBMWQ1RG1KWmhwMnBId19oR0RSa0VLWkxPdnR3YWZUdGxpbi1qa2ZKVktjaFllRF9yMXBtRWZra1ZHMDZuYkhwRVZJTDZ3UnVFeHE4VldySzE5Q1QyUFZBOXpLX21kOTZMNFc4SDBERzg1X1NkOXozTlFvU094MEdycA?oc=5",
       "published": "2026-12-21T16:08:00+00:00"
+    },
+    {
+      "headline": "Four trends shaping the future of RWA tokenization - FXStreet",
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQX1d2SWYxT2JyX1QtamtydE1qbjNiVi11b0Vad2RueWNyZ2M2MU1EUTlrRW04YS1Cb2ZWR1ZZc2I1S2F2N25oM1dfOEcwSHgtT0xub0dmdEphYmhJeThCSU5DQXBaS2hFV3ZyVGNMb1g1YXRvU3JrQmcxRmxmaEJDVXBmVGFOLWNxRG9TOHJLeFllcjRhRUwzV0N6bWxCTXIyZnExMTcyUEdqQWMwTFA4?oc=5",
+      "published": "2026-12-21T01:30:00+00:00"
     },
     {
       "headline": "Bitcoin rebounds, SEC clarifies DeFi rules, Bullish clears $4.2B deal | Weekly recap - Crypto News",
@@ -57,9 +69,27 @@
       "published": "2026-11-28T08:00:00+00:00"
     },
     {
+      "headline": "Standard Chartered says Japan's bond tokenization plans could help drive RWA market to $2 trillion - The Block",
+      "source": "The Block",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQWnhQaFMxSnBWbmU5V3hka1ptSlE1QjVKOWNIQzdVbGlqeEpRdkIydW9qVVA2SlVGVURpRnZTVjRxcG5od0Mxb0IwRXJHNndScmRPUTZfMGF4ZEN2MWYxSFI0X0hTNGttemZLa0NqbGtZQy1OYXpjVG9uSmdPN1FQTkFPTkZwVEhhSWVxLUk3WHdFckRMNmY1bVdPeTJzWmd5OVZqS0hpQUFOdWUtMTNsZE5sSXpUcm1NU3c?oc=5",
+      "published": "2026-11-16T08:00:00+00:00"
+    },
+    {
+      "headline": "Solana news: Wall Street giant DTCC to expand tokenization to blockchain in 2027 - CoinDesk",
+      "source": "CoinDesk",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSmwxUk9PX09vdXhNUlpMVUgyXzVpaFhIaTBpQ1pmYVdiNUxlV1lsZHZxemZLWTRXZ2lROUxNcjJaMWt5ZnMxXzRDMHFKUXg5UUVfd2tnNGdfcE0wOWNZYmpoWlZXUi0yendXT0FYVUltZXVQTkt1YVV1OWtYX0VDQi1xVjd4S2xzbTlOVVNkamctc3FORzlVeXExRlB2LWowa09MUldpOTBXNGpHNnpCdnFCWWxDamJfMmc?oc=5",
+      "published": "2026-11-12T08:00:00+00:00"
+    },
+    {
       "headline": "Thailand Establishes Regulatory Framework for Domestic Crypto ETFs - Lexology",
       "source": "Lexology",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaEhnQk1FMGVBaGVsTWtZZGJUYTZzTXRQNXFsSFdjMzRESFJPVFJNN1Zib0VvRnY0NUdwbTZ4bzJWVTVFeEF0N2JPeFNDTUhWTTVnXzRvYVFZS1ZWSnc2aUR1b0RJbWdKLW9YajROd0w3S0VYU0hNMlVpOFVlVDFDZTZlSHFlSDRKQlZz?oc=5",
+      "published": "2026-11-02T08:00:00+00:00"
+    },
+    {
+      "headline": "DTCC's tokenization launch could accelerate adoption and boost Securitize, StoneX says - The Block",
+      "source": "The Block",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNM1lOd3dsQm9LNGs4cGhFbTFKdmFKN0RqWEJCN2NQTmJkLThkMnljTDltMUVXOFRZYzRELUlBVFk1bWRCXzIxemkwZzdpQ09wYmVsYjlrWWFjM2h1QlhJWDk5ODVlcDM2ampYTnU2QWxERVFrcGtCVVl2TlB1ZjY1N0JhTjQ0ekJ2Y0JaclVkZHBsdHN1U1FZd1V6TkZNdVlYenk4TnVCdko?oc=5",
       "published": "2026-11-02T08:00:00+00:00"
     },
     {
@@ -79,6 +109,18 @@
       "source": "TradingView",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbXc5b25uZ09iTnNMNDRxUjFtVzVfbUhDMllFanRwV3A1czcwMV8zRkFpSEV5b2dSaWJ5ZEFOMVY4WkZQM1dNNEU0eFQzRGI3QVRkdjFET0ZKakdXNUFyZDBxaHROVUVOczktVVhfQXFrVk9wU3FhN1g4dEtnSXZLTDJaUDZXSTlfQ2VHTkRlSUhPQ3dyWWdWaHIxMk1FTW43M3RVN1dybWNzTWJMUlZpeGw2eFpJcnU1TzdfTVN4UQ?oc=5",
       "published": "2026-10-27T07:00:00+00:00"
+    },
+    {
+      "headline": "What is RWA tokenization? - Convera",
+      "source": "Convera",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ZV2NxNVZSd2lyOW1Ha0lFSnZFcHpIaDQ4ZlJiMDhYdWgyd01DdGZKb2R4bmNtZ3BRNy1jM3p3aFc1TEpNYVpQb05oWHk2VFZQQkRTTmhadU9CUWFaWndSejlyM2wzRVAtZXRsY2JmX01Tel9MWkUtRGtmVzE?oc=5",
+      "published": "2026-10-20T07:00:00+00:00"
+    },
+    {
+      "headline": "Citrini sees a tokenization boom. The harder question is who profits - CoinDesk",
+      "source": "CoinDesk",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNm1hVVVEOVNHdDNEVkJSMjQzSmJMYl8tOGFtM1haVFhvYzBqcHE4MkNSa1NKNEhJME95cGpSMGVjVDhBcWNkQjk2cS1RVlVUZ0VEeXhNWGpTcE42VnZLQ1BYb3J1ZnVtU1ctblJ6TkFESFZkZGZzTGNMUnpiVDBqZmI3NE1weTBzcndSeDJ6RURmV19lOEkwV05ueGs1Q0QzYzRaVVg2OXpUdW1YeWJoLVNB?oc=5",
+      "published": "2026-10-17T07:00:00+00:00"
     },
     {
       "headline": "3 Cryptocurrencies That Could Stage a Comeback by the End of 2026 - 24/7 Wall St.",
@@ -123,6 +165,12 @@
       "published": "2026-10-08T07:00:00+00:00"
     },
     {
+      "headline": "IMF: Tokenized Securities Market Quadruples - \uc870\uc120\uc77c\ubcf4",
+      "source": "\uc870\uc120\uc77c\ubcf4",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOaW91Rld6YWg3MkxoU29VT2o4OV85dkpTN0JTUU1ROG9QbVYtNWZkQ2ZlYUw0MDlBWlBaZkJ2U2lPMGd1QkZOaHFFVU84Uzd2aEU4NnpjaVZlSjNuNTFvMm80SF9BVG4tMU5DbHZSd2xrWnBLZ1BvX0F1SnRkbHFXY3EyOW1vUjJKV0o3bFRR?oc=5",
+      "published": "2026-10-08T07:00:00+00:00"
+    },
+    {
       "headline": "CLARITY Act Is Dead, but First 3x Bitcoin and Ethereum ETFs Clear US Regulatory Hurdle - CCN.com",
       "source": "CCN.com",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9qRWNwS3ZNbDdsdk5OdWdhdXk3czZuYnJiaWpWanRHVnFWYktqRENYajh0WTlZQlNaQng5ZFp1VWFSQTQtVnNSRHFoVG1WQXBVQkZfRTgxNkJBanAxcGhiTXY3Sk54R1hXejllcTVvT24zU3NlaWw3NEdSZjY2dw?oc=5",
@@ -153,10 +201,28 @@
       "published": "2026-09-28T07:00:00+00:00"
     },
     {
+      "headline": "Securitize Stock Surges 15% as SEC's Tokenization Exemption Turns RWA Theory Into Trading Reality - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLS1xeThnZnJxakhaVEFicTFwTGpUV0lJc3ZSUVQ1Tk9acFZIa3JaV3d0ZHFxT2ZWZnV2QVFMMm03aWZYaFpzRDZmcGN0Rjh5V3Bsc1hyVTNUYkZ6dEg1QnhwaFNGNi14NndlNnI0TUlfTktVSDI3dHFUU3Z1VHh3UEpyMXl2M3R5VEo0ZnZPR3JaeEJLdHFoZnFKdUE?oc=5",
+      "published": "2026-09-24T07:00:00+00:00"
+    },
+    {
       "headline": "fUSD For Institutions: Frgmnt Joins Forces with Anchorage Digital - CCN.com",
       "source": "CCN.com",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOel91MzFUQ212MFRwMG54UFFaNTNKb0Z6X2NLY0lxSjB0ZHRGcVFpbnNNYkhnOGE4ZlBsRVJWckNhdkl4Y3JrNDdmeWRTa1YwcG1OLXpPRlpXREZKTElZQVlKYi1CY2djZWo5VHVWZlE5enRqVzZxWkNPQUFuZ1RObjdCaHRzVFV6WkV4LVN3?oc=5",
       "published": "2026-09-11T07:00:00+00:00"
+    },
+    {
+      "headline": "Brazil\u2019s Tokenization Push Accelerates With $2 Billion Credit Plan - BeInCrypto",
+      "source": "BeInCrypto",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3Y0VxeEJtN0tpVjlMdThMaEJSRXFEMGltQ2w0eUhGcUhuSHRuNWlDeXJrQVpORUU5MDJkTHUxS3NSNkFmV0I2SUpocXRsVTBGQnBrcGpNMVJZTWw2bnk3MjNaNkxxRkRWWG9WZFhXRXVCYWpV?oc=5",
+      "published": "2026-09-09T07:00:00+00:00"
+    },
+    {
+      "headline": "Best RWA Tokenization Platforms in 2026: Who Is Winning the $30B+ Market? - Bitcoin Foundation",
+      "source": "Bitcoin Foundation",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWXo1ZXg4S2pfTWFvT1VUdmwtb2ttOXZJcURkT05abzhmd1hJMmh4VVZUQjBkbFdIRGlHQ0VWM1B0OUJwRTNWN19IM3lLYkRIR29QX2NLMVc0ZFpOYzZFaXU1ZUFNVDVfaEFpNEttV3JSLWNPU083U0lVYzZ4RHJISDdvNlh6WmlRc0JrMWtTRWsxQQ?oc=5",
+      "published": "2026-09-08T07:00:00+00:00"
     },
     {
       "headline": "Charles Schwab Expands Crypto Platform Beyond Bitcoin And Ethereum - CryptoRank",
@@ -175,72 +241,6 @@
       "source": "The Block",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNanR6TXhWZHhIaDdfaE1Wa0k3TWpGUkxYRUkyVVc2QXdjbk43RktMaWVnSVZKRjY3WkZhMWJuZmZxaGI2a0ZCam9DMmZzakl2VkJJNDdDSzFPMFY3bE5OSTdOSFJJMU5JelV4T1FVVHcydTdiSnQwaTJ3cnBGV09FSVUyRktMc2RjRWNZNkpOUHhPT3BwamZnVXl0dlVwQVU1Nmg0d3dadnVXdUZCajQyWC1yYVA4TnZwcXBYNFA1eWUyR05NYW44?oc=5",
       "published": "2026-08-27T07:00:00+00:00"
-    },
-    {
-      "headline": "Thailand moves closer to Bitcoin, Ether ETFs with draft rules - TradingView",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSnpPMWZ0UTItbkg5NUIwV3QyUkxYNUlkTDhsTkVhNFRiZmhsRjlaMlFuWHBfSmdTalNhLXF6TjhsVEhQSm5YbDJpdHdmSXZucU5fY1dxcHhMVjhfdmpiWWFLa1JhNUFHUTUwcWNEcnlvd0xsbk9vekIxUm1yNDFmS0p1dWwzT2pXeDAyZGRxUXFNQzFzR2ZIeU9HYXQ5WmhEbmVCWkEtampkam95VzVDajVfd0NBeVFCZWFKVUVZVkpvZw?oc=5",
-      "published": "2026-08-25T07:00:00+00:00"
-    },
-    {
-      "headline": "Ethereum Co-Founder Joseph Lubin to Visit Seoul After 7 Years, Joins KBW2026 Speaker Lineup - finance.biggo.com",
-      "source": "finance.biggo.com",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ybTBwaEFUbXltWDlsSTM2QXZ5czJPZ2VNOVBZeGU1Y0Z1UUtNLUI0WWdKbEJLbjdnbVJvdGZRX0RIUFQ4dkhFS1ZuMjV5aTN0MzRpbERDRWk0bVVpX1NRM3VnNnRLS2U3dlJSYWFaZlF3M19Banc?oc=5",
-      "published": "2026-08-24T19:29:59+00:00"
-    },
-    {
-      "headline": "The AI Crypto Boom Is Cooling. Here\u2019s Where Smart Money Is Moving - Bitcoin Foundation",
-      "source": "Bitcoin Foundation",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONUQ4dUFGRGJMemVvdXVUQ0dRdTZYZGJUdEFkdGNNeW5vS2ljdDVwcnJhWDRmMmFMcmlNRDY5M3VxY1RMbFpoS2gxd1ptV2xod1hJNU1pNjlGTFA5RVdKOVlNRTl1Q2xhdXNCVDBGZk9nbWpaalFzZElzOHNBcTY4Q0h6U2Y1aWJyU1B5eTBMdWR2OWhPdEwzWWFPNV91bXlEa2RhWmhORnJKYm15?oc=5",
-      "published": "2026-07-30T07:00:00+00:00"
-    },
-    {
-      "headline": "HSC Conference to Bridge Digital Assets and Institutional Finance in Ho Chi Minh City (29 Jul) - Binance",
-      "source": "Binance",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WODJYaUpCakRIT1E5WllWR1NqeXZSN0VQaWlKYUxRcm5EMk9Kak8xeUEwM0IzSEx5Q1RZVENqQmtHa3ItZkNNLUgyS0pTSnczenBGQTNoYjdqUHRncVBPSFZORHM?oc=5",
-      "published": "2026-07-29T07:00:00+00:00"
-    },
-    {
-      "headline": "Galaxy launches onchain yield vaults for institutions - CoinDesk",
-      "source": "CoinDesk",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNTVOZmtMYUMxZmRQMkc2QVV1WmJSUU41ODY1XzVDN3ZwZU1YQVFUdWk3MTByX2YzTlBERkZLc09mcURYN2VDTmpfdHBhcllsX3g5YzBSaWwzNEE5YkoydTNmTFVDd1BCemhEX2xpSG9yS2ZaWGlkdEF4S0ZSajU3a0N3bTBzMk9qM2p0TVNidU9seFMxbWJhV0VBVEQ4dGE5dGNWWnJyV3NGaFE?oc=5",
-      "published": "2026-07-16T07:00:00+00:00"
-    },
-    {
-      "headline": "Over $7.2 billion have migrated from LayerZero to Chainlink CCIP as Mantle joins exodus - CoinDesk",
-      "source": "CoinDesk",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRDhHamcwNnJqNmRCa1ZaLVVQUmYtRG5oek9BTTFLbjBGN2pTSmk5QjdGYi1GUFhNUHpuS0tweU44bmY0elBESkZWR2NOOHlmTVRJQ2N0UmZZQ3o3UUM2c3Zsc1lYOUwwajJrWkRlUkdnZGNiNHQwcW4ySEJHUkNVWVFnSzRaalFHZWszZ0JSNHZhYm9sQmJpSlJPd25IajE3Y0hrTG9MYkxMWTZMMDJRNXV5aUZyRF9TcnJPSmVJLUgyYU14N0I0Ml9GTE5xUzA?oc=5",
-      "published": "2026-07-09T07:00:00+00:00"
-    },
-    {
-      "headline": "Ethereum Institutional Launches as Independent Non-Profit to Bring Institutional Finance Onchain at Scale | Corporate - EQS News",
-      "source": "EQS News",
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOWGc2RUpiTTJNWi10TXh4ZFZLS0o0eFdJcnNsQ3N0ckw1Y2xRVXJEOWZqNWduUU9zMWgzTUIxV2NxMFNPMGcwQlZUcF9NRkNCZTNPQk51b2ljemdNSHp6Mm1hT2ZLaEh5RmlmZWxoanliSnN6aGdiYjdOdW5lM0JLMU43bG1fcnMtT3RUQVR4WkxLZnVBN2lKcWNLS1d1OFYtMm5aczFLUzZyenRYVGRWcGY4Zl9ydmRuLXhuWkk4V3FRbkhhQVpGRTBhQWJMYXlqSV9CZlVsVjZGM01CSnlqYWlWbTdYcXF5YkVOdEZ5SHJYY1EwNUM1UlRMNmF0cTB6bjN3QjFyektXWXlrRUNtRDdVcw?oc=5",
-      "published": "2026-07-01T07:00:00+00:00"
-    },
-    {
-      "headline": "cirBTC Is Live on Ethereum for Wrapped BTC Deployment - www.circle.com",
-      "source": "www.circle.com",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EVi01VnNoVDVUV0pLZWM5ckJfS1hNQlQ0MFQwdHpKVGdPcHZZUVNVM25OYXE3QzJ2Mkp4QXVjeWxVOHplbGhOeGVLSXE2cGFPN1JyMGRGbkQxYmd1Z0w0NXdIdmV4NjFSMHc?oc=5",
-      "published": "2026-06-08T07:00:00+00:00"
-    },
-    {
-      "headline": "Exclusive: Standard Chartered's Venture Arm 'Very, Very Close' To Owning Institutional Crypto, Exec Says - Yellow.com",
-      "source": "Yellow.com",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeFZ5SHNxZjk5Y2o4WDdIQmhPRnotaThRdmhYekNZY05zZzgzbVJyUjRYZFpjVFo5UU1ZUndGXy1US1VfMGJfV1IyUmhuVGRkdEktR3JaV3hiZmhzZ1htMWR1WmhuTU9YZkJXNTBXWFRUMG5IQjk0T2p6OE9GaE1vcUJ0dnZORE5KT0JLUQ?oc=5",
-      "published": "2026-06-02T14:04:08+00:00"
-    },
-    {
-      "headline": "Grayscale Names 4 Altcoins Likely To Benefit From the CLARITY Act - BeInCrypto",
-      "source": "BeInCrypto",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9HMkV1VVJWeFEzWnk5b1FvakZfZndOUnB0NFFiU3RGQTVkbF96dFd5MGJicEU0MGlabnhyOHBBYjc1Y0FYdlh3Y1piQ0JSakg2Vmx1T1g4am9UMUFUaHNLRmZnQzlQa2RHZkhkZElB?oc=5",
-      "published": "2026-05-22T07:00:00+00:00"
-    },
-    {
-      "headline": "Beyond stablecoins: The emerging architecture of on-chain money - McKinsey & Company",
-      "source": "McKinsey & Company",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSk13UnRVNERuLTdrYThXRkJIUnQ2Vm1VdFV2NU40cFRVSkxacWhBY00tQ1FtcnhTdmFZTUMzdkl3cnhHQnl1cFJval9NZC03cUNVczhtY0dMQjZvRVp4eldSUzh1VW9lbjZxVGZDMHlKZzlYS0VyajRGZnhqLWJkN1ducVdEMUVZZzQxamRqbVhjbExOdUsyNERyZ1NJREY1NmlUajl6ZUgzV3haYmw4VzNINlVyMnZZNG12b05OMjN0RVFiYXBERXJ3?oc=5",
-      "published": "2026-05-21T07:00:00+00:00"
     }
   ]
 }
