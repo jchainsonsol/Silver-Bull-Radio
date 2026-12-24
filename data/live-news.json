@@ -1,7 +1,13 @@
 {
-  "updated": "2026-12-23T21:35:28.086035+00:00",
+  "updated": "2026-12-24T01:51:34.805455+00:00",
   "refresh_minutes": 5,
   "items": [
+    {
+      "headline": "XRP Accounts for 9% of T. Rowe Price's Crypto ETF: What SEC Filings Reveal - Coinpaper",
+      "source": "Coinpaper",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbnFLNVpncHhqV2t6dU1qdU5SdDJoYkx0cVpNMjFQbGlYeHBINnBPWXJreUw5eXdHaTRRNGRmZ1luY25sbXFmMzlSM0ZaZVhZVy10Q0FSUWo1ZHZGXzduZHRfcVNwVENHdHBaOWR2T2szdlQ2bC15aFduT1FUdXlSMElWamhMOGI0THh0anZjMTRQTFJYeE44eGhfbVczQlp2?oc=5",
+      "published": "2026-12-23T23:57:41+00:00"
+    },
     {
       "headline": "XRP Ledger Records $2.3 Billion in RWA Transfers, but One Token Dominates - Coinpaper",
       "source": "Coinpaper",
@@ -43,6 +49,12 @@
       "source": "Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTnFuZHhSLWtNRmpJdV84V2V4N0RFZk42QnhWMDJZNC1kYTdEc0JfazR3MVdhVXJ2bldmSVliOXBYNENKeWJmYU4tVm8xbVlXb0VoZGl6OWd1MnZBaDVWUjNxNWQzN0VVVW1WWnM2VDRiTDI2Q1ZGZldPaUh0MDFIeHVOTTA1bThUNVNleXM5blNXZw?oc=5",
       "published": "2026-12-09T08:00:00+00:00"
+    },
+    {
+      "headline": "On-chain capital markets 2026: Rise of tokenized real-world assets - FXStreet",
+      "source": "FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYXBpU1NiblF6VVc3c1hhaWVVb3U0enM1RUpmMjBpcF9TWURhVkV2akN6bkV0UFpXN0NiWHBRT0tFRFVVQTVEWDhOTnZJLWVvUklIaDU0LUhxcmR5QW05eGtDcnlLRVdXWU1GY1NmMGNVUHJ0b1FjQk1nZjlCdU9QNEpoQUp3WXdCdjZDcDdpUmY2ck12QlJWRUh6SmdqSlNzQlhMWTJTSDVoM1NaWEVyQXhObm9DWXZNbFFxWFJoQV9pMEk?oc=5",
+      "published": "2026-12-08T08:00:00+00:00"
     },
     {
       "headline": "Thailand Opens the Door to Crypto ETFs, but Shuts the Back Door on Foreign Ones - BeInCrypto",
@@ -177,6 +189,12 @@
       "published": "2026-09-30T07:00:00+00:00"
     },
     {
+      "headline": "Best Altcoins to Buy in October 2026 Before the Next Crypto Rally - Bitcoin Foundation",
+      "source": "Bitcoin Foundation",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSDBLaXhSUWxkek1LM3Z5a25uNWh6cWF5YklsUnl5Sk16VWxKLTN0Q0pUcVJSVUk3cmxFWGljQlRySE11NUtaa0ZreUZjMHZ2NjZHOGxnelBqVFlVTHdFOVZTT1V3UE5HMVdGa2RwZkZFRl9uMzJ4bEZ3UXhabDl0Z3pqUXlETlFRSmtPYVpRRHc3dWpDRzdlbTh2ejBxMjVua3ZFcmcxT3ZEX2Q0UE9j?oc=5",
+      "published": "2026-09-30T07:00:00+00:00"
+    },
+    {
       "headline": "Chainlink vs Solana: Which Is the Better Buy After Chainlink\u2019s 96% Quarter? - 24/7 Wall St.",
       "source": "24/7 Wall St.",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOb2FfM3AxQkpZTHkxTHVUV01nbVRyaVdkVGNGNHB2QVRIWjkzcngzVy1NZWJwSXhlWk85bDhZZ0UteWpHSUtTSlhDVnhuQldiMkJoeHhEZGVoRXBNODFFem0wUVRrQ2lKdkt1aDlsek5zQldYWFdjV2tqdlF4aGM0cjBKOFlRWFUwUTBWYzhCMTFqWHhJUS1tRDRocEczNW5pLU5pNzM1T25WdUtIS1ZHUEEtZElZNkxjNllqYTNuQkszT3FUWlZPMzhB?oc=5",
@@ -213,12 +231,6 @@
       "published": "2026-09-08T07:00:00+00:00"
     },
     {
-      "headline": "Charles Schwab Expands Crypto Platform Beyond Bitcoin And Ethereum - CryptoRank",
-      "source": "CryptoRank",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSWpBYS13REtaN0J1MS1OalljVy1nU1JicnBIRllEV195aEVFcVVRNmwwek5RU0NraWhfazJTb1l4WlZITWdoQWQ4YTNlcmZBYVlTWkFBRnRtdUtxQUc5WlE2a2p1bnFLRWh2SW9JcjBOdkJwQXFqN0phREhhcE8yOGNnMktYWDBLV01fZlZ6Q2xPWEVCTG1vXzRzYlhVbE8zQzZkbjBB?oc=5",
-      "published": "2026-08-31T07:00:00+00:00"
-    },
-    {
       "headline": "Charles Schwab to add Solana, Avalanche and Chainlink to crypto trading platform - The Block",
       "source": "The Block",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNanR6TXhWZHhIaDdfaE1Wa0k3TWpGUkxYRUkyVVc2QXdjbk43RktMaWVnSVZKRjY3WkZhMWJuZmZxaGI2a0ZCam9DMmZzakl2VkJJNDdDSzFPMFY3bE5OSTdOSFJJMU5JelV4T1FVVHcydTdiSnQwaTJ3cnBGV09FSVUyRktMc2RjRWNZNkpOUHhPT3BwamZnVXl0dlVwQVU1Nmg0d3dadnVXdUZCajQyWC1yYVA4TnZwcXBYNFA1eWUyR05NYW44?oc=5",
@@ -229,18 +241,6 @@
       "source": "Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdVRyS0Z1bURuNHlnU1l5WWt3NWtqcm1hZElMS0xnbXlBOUE2NmQtcDBQcEVEb1E4b21tcFV1bTk2Zkw0ZWxlaHZjb3JIVFBwbV9CR21DWE5uS3c5N0ZaMTNsMm1PZ0lsVTNXaUhKQ25HUFN2U2JpNXN4T1ZmWVdjaEItRktzQ0xZU1BkRnBXVzhkT1NWbDdIU2lzN3ZJUGd4bG9j?oc=5",
       "published": "2026-08-27T07:00:00+00:00"
-    },
-    {
-      "headline": "Ethereum Co-Founder Joseph Lubin to Visit Seoul After 7 Years, Joins KBW2026 Speaker Lineup - finance.biggo.com",
-      "source": "finance.biggo.com",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ybTBwaEFUbXltWDlsSTM2QXZ5czJPZ2VNOVBZeGU1Y0Z1UUtNLUI0WWdKbEJLbjdnbVJvdGZRX0RIUFQ4dkhFS1ZuMjV5aTN0MzRpbERDRWk0bVVpX1NRM3VnNnRLS2U3dlJSYWFaZlF3M19Banc?oc=5",
-      "published": "2026-08-24T19:29:59+00:00"
-    },
-    {
-      "headline": "Cboe seeks SEC nod for first US 3x bitcoin and ether ETFs - The Block",
-      "source": "The Block",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbzJVbzZPTi14NUUzaURFUE4ybEo4bm9zV3lOZjRVU3d6bUpvdXlpb2taZjJIYUczNHBUR2VGNFA3MUdyWDVuYnpsUlVvNWl4Y2NWVlNjTFhTVEdaWmJyeUxaRHM4WDdxeUpNZGRDWmU4RldJRXVTcVBwWEc3T2xFNkxXaGdySHBjVUpWUHNCdnpJUV8tOV8zWUFXT1RubVlKcEdNUXdJendsTUNKMjQzWXJIckRVUQ?oc=5",
-      "published": "2026-08-14T07:00:00+00:00"
     }
   ]
 }
