@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T10:17:30.917768+00:00",
+  "updated": "2026-12-28T20:54:24.899735+00:00",
   "refresh_minutes": 5,
   "items": [
     {
@@ -153,10 +153,10 @@
       "published": "2026-10-08T07:00:00+00:00"
     },
     {
-      "headline": "CLARITY Act Is Dead, but First 3x Bitcoin and Ethereum ETFs Clear US Regulatory Hurdle - CCN.com",
-      "source": "CCN.com",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9qRWNwS3ZNbDdsdk5OdWdhdXk3czZuYnJiaWpWanRHVnFWYktqRENYajh0WTlZQlNaQng5ZFp1VWFSQTQtVnNSRHFoVG1WQXBVQkZfRTgxNkJBanAxcGhiTXY3Sk54R1hXejllcTVvT24zU3NlaWw3NEdSZjY2dw?oc=5",
-      "published": "2026-10-06T07:00:00+00:00"
+      "headline": "SEC Proposes New Rule for Investment Advisers to Hold Bitcoin for Clients: Which Coins Will See Over $100 Trillion in Managed Funds First? - 24/7 Wall St.",
+      "source": "24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPbWpJcTdmVXVPU1JCR09kZUVTMDRZRnhfNVd0SVZsbk0yM0xHWlNqMngwQm1LWWdOTFpEMnQxdkxwcDBqYlQ5RGlNLTlkN21WZk03RElKYWd1cG52UTRqYzdscktyNzdMb3Z0WTItcVN3YVRoOVFVOXRIYllhUEpoT2o1d3FCRE9YVlVXMHhNMlFaazRpRW1mNUFVNlhxTjRYalRvMU9mQ2dPcGNkUDBYUXVMU1pWdVFaYlFSXzJyU0hGaFVlX2FjV0lJaElvM2N3VUpLbXB3bVNDNlBFVkpBaUJ6YnV6eGNxSTdHX2Z1aGhTZFNZd2NDellqT2ZrNnJLREl5d0lxYk1QLUhvVlFSUWphVUZyWGlvbHExeXBGSQ?oc=5",
+      "published": "2026-10-01T07:00:00+00:00"
     },
     {
       "headline": "Chainlink vs Solana: Which Is the Better Buy After Chainlink\u2019s 96% Quarter? - Yahoo Finance",
@@ -183,22 +183,16 @@
       "published": "2026-09-28T07:00:00+00:00"
     },
     {
-      "headline": "Securitize Stock Surges 15% as SEC's Tokenization Exemption Turns RWA Theory Into Trading Reality - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOLS1xeThnZnJxakhaVEFicTFwTGpUV0lJc3ZSUVQ1Tk9acFZIa3JaV3d0ZHFxT2ZWZnV2QVFMMm03aWZYaFpzRDZmcGN0Rjh5V3Bsc1hyVTNUYkZ6dEg1QnhwaFNGNi14NndlNnI0TUlfTktVSDI3dHFUU3Z1VHh3UEpyMXl2M3R5VEo0ZnZPR3JaeEJLdHFoZnFKdUE?oc=5",
-      "published": "2026-09-24T07:00:00+00:00"
+      "headline": "Securitize Stock Surges 15% as SEC's Tokenization Exemption Turns RWA Theory Into Trading Reality - BeInCrypto",
+      "source": "BeInCrypto",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wbTJlazlYeHhYMDJpdHhrTkxpX2wxZGpaSmVKNkZ4ekZRQ0d1N3B6dWRtaG1SYkFSZ21jbWxmTFBZOFZVX0xWQXc4OExnZEh2VzN2SG1Dd291VHZ5ZkZ1dnEwUlpGczBUR1V3ZVRpODZGQQ?oc=5",
+      "published": "2026-09-25T07:00:00+00:00"
     },
     {
       "headline": "Onchain finance is coming to Wall Street\u2014and ignoring it is no longer an option - Fortune",
       "source": "Fortune",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObWV2cDY0ZUJHTEYwQnlBTXdacGk0bnEzWTRvNlhSTFE2T3JXYUszUTZhaGdPaENjenBGa2UzVERUMzZJOUt4dnBoWjNIelYzRGd6VjFhQnVKRFBMTm5xLWM2ZklWc3JVSnYwOGZKS3JkSEFmMUQ2Tll2a2J0Z1hKR1RFNGkyVWxPVGd0TVJpTjF6SDl2cEdtTjRuYUcyUjJVQ0RvYU1yVnJuQldCeUk4Vg?oc=5",
       "published": "2026-09-18T07:00:00+00:00"
-    },
-    {
-      "headline": "SEC Approves Ethereum ETFs For Trading - Legal 500",
-      "source": "Legal 500",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVkl4dzlLZkVodnNXOTJSeWpJUlhPX3huMExHb2dYTW03ZDNkUkNyQkFESEI3QlA3YldRY0V0eE8xM0c3RlFUNkJhWV8weklobTdCQjRHanB5anR5TTBNSFpuV0REa2x0TnJDZi1fSEFKbVBtNDZDX3QwSW1qcm5kM0JPNkNGU3EwM2FISldWUTlKdWEwcmpEN0c4YjhqYmdnRWRj?oc=5",
-      "published": "2026-09-17T03:39:23+00:00"
     },
     {
       "headline": "fUSD For Institutions: Frgmnt Joins Forces with Anchorage Digital - CCN.com",
@@ -229,6 +223,12 @@
       "source": "Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdVRyS0Z1bURuNHlnU1l5WWt3NWtqcm1hZElMS0xnbXlBOUE2NmQtcDBQcEVEb1E4b21tcFV1bTk2Zkw0ZWxlaHZjb3JIVFBwbV9CR21DWE5uS3c5N0ZaMTNsMm1PZ0lsVTNXaUhKQ25HUFN2U2JpNXN4T1ZmWVdjaEItRktzQ0xZU1BkRnBXVzhkT1NWbDdIU2lzN3ZJUGd4bG9j?oc=5",
       "published": "2026-08-27T07:00:00+00:00"
+    },
+    {
+      "headline": "Cboe seeks SEC nod for first US 3x bitcoin and ether ETFs - The Block",
+      "source": "The Block",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbzJVbzZPTi14NUUzaURFUE4ybEo4bm9zV3lOZjRVU3d6bUpvdXlpb2taZjJIYUczNHBUR2VGNFA3MUdyWDVuYnpsUlVvNWl4Y2NWVlNjTFhTVEdaWmJyeUxaRHM4WDdxeUpNZGRDWmU4RldJRXVTcVBwWEc3T2xFNkxXaGdySHBjVUpWUHNCdnpJUV8tOV8zWUFXT1RubVlKcEdNUXdJendsTUNKMjQzWXJIckRVUQ?oc=5",
+      "published": "2026-08-14T07:00:00+00:00"
     },
     {
       "headline": "Coinbase picks Abu Dhabi for its global tokenized asset push - CoinDesk",
