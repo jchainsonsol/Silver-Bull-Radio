@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T00:23:22.925922+00:00",
+  "updated": "2026-12-30T06:57:06.358304+00:00",
   "refresh_minutes": 5,
   "items": [
     {
@@ -51,12 +51,6 @@
       "published": "2026-12-08T08:00:00+00:00"
     },
     {
-      "headline": "Thailand Opens the Door to Crypto ETFs, but Shuts the Back Door on Foreign Ones - BeInCrypto",
-      "source": "BeInCrypto",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBiUlVZbjlQWTg4ZWw2S3duU1Zkc2pVRjJ5d3NKRFI3MEVYU1B1ZDBjN1ByeEFIeHdnVW51MkI2NG95Z0Q0d0F2c01JYzJKT3ZhS3RSOGw2SEpqRzZIanhvNlJFSldVcGNMY2hpR2l3?oc=5",
-      "published": "2026-12-01T08:00:00+00:00"
-    },
-    {
       "headline": "Best Crypto to Buy in December 2026 - 24/7 Wall St.",
       "source": "24/7 Wall St.",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdWUxOGtZRmFvaFlVeHZJeGZIalFnU3ptWDMzN1IwdnVwZUJxS1hMSGVtY0c1cEZvc0xrRFIwLWd5X3gtc0hzdHZjNFZSaVpBaXRmazdRbnpYQmk5RENFUFlxeWlkYTZKSHoyNmY4eEp0SUx1enpBVURld2p6M0l5VkhyLTV6aXUwcmFqWC11UVFfcDRxSWZycndn?oc=5",
@@ -79,6 +73,12 @@
       "source": "CoinDesk",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSmwxUk9PX09vdXhNUlpMVUgyXzVpaFhIaTBpQ1pmYVdiNUxlV1lsZHZxemZLWTRXZ2lROUxNcjJaMWt5ZnMxXzRDMHFKUXg5UUVfd2tnNGdfcE0wOWNZYmpoWlZXUi0yendXT0FYVUltZXVQTkt1YVV1OWtYX0VDQi1xVjd4S2xzbTlOVVNkamctc3FORzlVeXExRlB2LWowa09MUldpOTBXNGpHNnpCdnFCWWxDamJfMmc?oc=5",
       "published": "2026-11-12T08:00:00+00:00"
+    },
+    {
+      "headline": "Charles Schwab brings Solana, Avalanche and Chainlink to retail investors - Crypto Briefing",
+      "source": "Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbDlMYURkX2ozOE9mZkhacEhaQzB6Q2p2Zlp1cmk2bmpRN3ZqaEs5MlVlaWNaQnJLN3VfeG0zMzZhMXJGcTRXdnhJd0VQZWszZTdOdV9TWXp6US1maFI5STA4RkszUDNnNGNwMGlSWmg0VUIzazdHWmt5V2ZKcG5oVS1TR25MenlJMjJuakNiX0RXYVNZ?oc=5",
+      "published": "2026-11-09T08:00:00+00:00"
     },
     {
       "headline": "Thailand Establishes Regulatory Framework for Domestic Crypto ETFs - Lexology",
@@ -105,10 +105,10 @@
       "published": "2026-10-20T07:00:00+00:00"
     },
     {
-      "headline": "Top 10 Ways to Generate Income From Tokenized RWAs - DataDrivenInvestor",
-      "source": "DataDrivenInvestor",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRjVvNWNFTzBScDk4S09BdU91RFAwRFF6MEI5RGZuc2I2MkViQTJHdFNPNmZwNlJlQ2RsOTVpbzFSbVA1eWV4LXNBdUZDcmwzakJXR3pRUy1OT0ZBZEE1RU5aNTlIa21ObGtrdUQ1WnU4VzJOdk41UE9nWVJjVEl5Yk5lZzJLbHlBOHg4LVRvS3dkcXd5aS1ueUI3QkRld1I3Rlo0?oc=5",
-      "published": "2026-10-18T07:00:00+00:00"
+      "headline": "Thailand has taken a significant step forward in the development of regulated crypto investment products. - ETFGI",
+      "source": "ETFGI",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ2JFTmhYd1cxRG5pR0lYSHBBRVM1aVhGbWpMU3pDLW5ISVduZGttcUZrR0E0SjZZRlhpckc4NzFoTlFUcHVPMWRKNE1qVnJ1RnRnZVhna09fOWJyb0FHTnh6ZHFSNEpOcjdGbzhSYmVJNHF2US1teEZpbjZPYi1CNWJMcXlZUjJkaHNhejB5UzY4TWM0dE52Ul9PejJid0wxQ01TX21IXzQ4eHNwaUVVdA?oc=5",
+      "published": "2026-10-19T07:00:00+00:00"
     },
     {
       "headline": "Citrini sees a tokenization boom. The harder question is who profits - CoinDesk",
@@ -133,18 +133,6 @@
       "source": "ETF Database",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS1oxb2kxOVlRM1lfczZBeEMzU0JMTjJXSi1rZTEzVlpjVHNJZE83LWV6aGhGcHIxQ0VfREs1c1BlMDZ1OGRzYUE2MWU2Y1pYeUJIazN0Qnp5SE9feWhKbFZBNU1ZMmFRdE15VlFfSnFmV3RjNlpHMTRpWm5zQ2JieUxySzVmcy1VcmtnVnVJM0lFb2RXQmt1S2ZjOVdsbFk?oc=5",
       "published": "2026-10-15T07:00:00+00:00"
-    },
-    {
-      "headline": "Bitcoin, Ethereum and XRP Price Analysis This Week: CPI Data in Focus - TradingView",
-      "source": "TradingView",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMzFKbG1pbUV4MEJmU2dGMnh0dk05bXFQMS10d2NhNTBMUmQ5Z2l4TU9wUkNiX2tLaHJDSG1zOF82dXhIVUswY3Z5MEJJYWRCbndlUF9wSlhZbEhCenBGdUd3SGpGWG9oMURDQlNSRDlXT3FXSmY1OU0yeU9senA5aklYenNUdlBtcTdTa0pXX00xWmt4THg5T184RWxFTXJnM2JZMDgwcUVFamR0cWlkX2RtcDBaZ3Jnc3MzTDhwci1pZlNVS1E?oc=5",
-      "published": "2026-10-12T07:00:00+00:00"
-    },
-    {
-      "headline": "Tokenized U.S. equities offer off-hours access but carry liquidity and stability risks, IMF says - CoinDesk",
-      "source": "CoinDesk",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOUpJNUtDZ2ZVQjlTQzBvVTBIU2Q4YURxcnJnNDZXRnppd2QwMU8zaUNRM00zbGZDUHc1OXBpOU1DeklSeVlhbk5lX202S3U2NXlmY2x5dHRuLVFlUXBfU0dadW96YXpOMF9vNDhDWms5SS1mVGpBQWVOeDNSeS13SlN5Y0JHODAtQjVFcTdqTnpleTRvZHFIZU04YTZTaEludlVBQkx6Sk1SRDdjTWswSDdsamw2VUtCUlhHa1lzRngtVkU?oc=5",
-      "published": "2026-10-11T07:00:00+00:00"
     },
     {
       "headline": "Thailand SEC issues bitcoin and ether ETF rules set to take effect Oct. 16 - The Block",
@@ -223,6 +211,18 @@
       "source": "CCN.com",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOel91MzFUQ212MFRwMG54UFFaNTNKb0Z6X2NLY0lxSjB0ZHRGcVFpbnNNYkhnOGE4ZlBsRVJWckNhdkl4Y3JrNDdmeWRTa1YwcG1OLXpPRlpXREZKTElZQVlKYi1CY2djZWo5VHVWZlE5enRqVzZxWkNPQUFuZ1RObjdCaHRzVFV6WkV4LVN3?oc=5",
       "published": "2026-09-11T07:00:00+00:00"
+    },
+    {
+      "headline": "Brazil\u2019s Tokenization Push Accelerates With $2 Billion Credit Plan - BeInCrypto",
+      "source": "BeInCrypto",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB3Y0VxeEJtN0tpVjlMdThMaEJSRXFEMGltQ2w0eUhGcUhuSHRuNWlDeXJrQVpORUU5MDJkTHUxS3NSNkFmV0I2SUpocXRsVTBGQnBrcGpNMVJZTWw2bnk3MjNaNkxxRkRWWG9WZFhXRXVCYWpV?oc=5",
+      "published": "2026-09-09T07:00:00+00:00"
+    },
+    {
+      "headline": "Best RWA Tokenization Platforms in 2026: Who Is Winning the $30B+ Market? - Bitcoin Foundation",
+      "source": "Bitcoin Foundation",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWXo1ZXg4S2pfTWFvT1VUdmwtb2ttOXZJcURkT05abzhmd1hJMmh4VVZUQjBkbFdIRGlHQ0VWM1B0OUJwRTNWN19IM3lLYkRIR29QX2NLMVc0ZFpOYzZFaXU1ZUFNVDVfaEFpNEttV3JSLWNPU083U0lVYzZ4RHJISDdvNlh6WmlRc0JrMWtTRWsxQQ?oc=5",
+      "published": "2026-09-08T07:00:00+00:00"
     },
     {
       "headline": "Charles Schwab to add Solana, Avalanche and Chainlink to crypto trading platform - The Block",
