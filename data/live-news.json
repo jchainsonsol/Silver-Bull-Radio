@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T21:02:39.763028+00:00",
+  "updated": "2026-12-31T01:38:43.249572+00:00",
   "refresh_minutes": 5,
   "items": [
     {
@@ -7,12 +7,6 @@
       "source": "CoinGeek",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB5RTlTTXFaVXpyWDlZcnlRUTdfMHlWM09SWDRsUkpGeGVHN3ZOMjJ3RnZMRDFtWnlaZ3RTX1JlZUtxMlNLVGlsWVBKcWtzUEZRN2NQM2hldk1JX3dDZTlySFhQRTR4dVVsVERRMmlnS3hDNDlMU0dRLWp3UQ?oc=5",
       "published": "2026-12-24T12:00:00+00:00"
-    },
-    {
-      "headline": "XRP Accounts for 9% of T. Rowe Price's Crypto ETF: What SEC Filings Reveal - Cryptonews.net",
-      "source": "Cryptonews.net",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9QV2dJR3YyQVpzckM5REtJOS0ydmFuWWNXQ1JmbkVNMVJ6Qmx2X3VtWWllRFhwbmJkX3JKRVg3dHU5dFhzUHFkRXJCa3hxaDdMMkNUbVdJamY?oc=5",
-      "published": "2026-12-24T00:33:01+00:00"
     },
     {
       "headline": "Four New SEC and CFTC Commissioners Were Confirmed. What Could Change for Crypto? - 24/7 Wall St.",
@@ -51,12 +45,6 @@
       "published": "2026-12-08T08:00:00+00:00"
     },
     {
-      "headline": "Best Crypto to Buy in December 2026 - 24/7 Wall St.",
-      "source": "24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdWUxOGtZRmFvaFlVeHZJeGZIalFnU3ptWDMzN1IwdnVwZUJxS1hMSGVtY0c1cEZvc0xrRFIwLWd5X3gtc0hzdHZjNFZSaVpBaXRmazdRbnpYQmk5RENFUFlxeWlkYTZKSHoyNmY4eEp0SUx1enpBVURld2p6M0l5VkhyLTV6aXUwcmFqWC11UVFfcDRxSWZycndn?oc=5",
-      "published": "2026-11-30T08:00:00+00:00"
-    },
-    {
       "headline": "3 Cryptos That Could Double in 2027 Before Bitcoin Does - 24/7 Wall St.",
       "source": "24/7 Wall St.",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM2VoZkFxT2d3cmhPYzE0Y3BON0hXclN2ci1PNWtXOHBSY0FnUUJOZUZ5VFY2cXdXRXVPR3VWekg1TkNyd2c1eHpJQnBJRVZvSmJHbFpMNmJROE1BdzVQbHkwS3FFbkFVLXhZdmVRcVlybjRaeWFNN3IyUUJyWWI4ZHFOU0UxVFZ0Z29rSFdpaFJscm1RUlhhWmxTMTVRZ1kwb000UFU4Q096dGl3Qk1VcXc3Q0c?oc=5",
@@ -93,6 +81,12 @@
       "published": "2026-10-30T07:00:00+00:00"
     },
     {
+      "headline": "AI Price Prediction: ChatGPT Predicts Where Ethereum, Chainlink and Uniswap Could Be by the End of 2026 - 24/7 Wall St.",
+      "source": "24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNcDM2dnpfWFF3dGdoQndJWHhDOUtoSFdGN2lPSURQejdUYTFCS3VLNXYtZkpvSlkyUVBTUWhYTjFwWTRaOFZtZmtTc1ZGNWpieDNjT1IwVktpSzFlQTYxQWh5U1ZweDB2ZGZpSmc5ZmNKZGxmaktsMWNhcG9sellDRFUwTmdKZHAzVTZkbGttMU45XzQ3UmtURUZXdm9wdnZvWk1nV3RXTUJhX0xRNVN5UXZFb0RuLXZtanpfcGt5Tk43UW5SSTZOOVBrazdfWkJzcUs3cFBzZFp6SXRvLW9UalI4dHlBUUdaR2k4YkZjYzdqQQ?oc=5",
+      "published": "2026-10-26T07:00:00+00:00"
+    },
+    {
       "headline": "What is RWA tokenization? - Convera",
       "source": "Convera",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ZV2NxNVZSd2lyOW1Ha0lFSnZFcHpIaDQ4ZlJiMDhYdWgyd01DdGZKb2R4bmNtZ3BRNy1jM3p3aFc1TEpNYVpQb05oWHk2VFZQQkRTTmhadU9CUWFaWndSejlyM2wzRVAtZXRsY2JmX01Tel9MWkUtRGtmVzE?oc=5",
@@ -127,6 +121,12 @@
       "source": "ETF Database",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNS1oxb2kxOVlRM1lfczZBeEMzU0JMTjJXSi1rZTEzVlpjVHNJZE83LWV6aGhGcHIxQ0VfREs1c1BlMDZ1OGRzYUE2MWU2Y1pYeUJIazN0Qnp5SE9feWhKbFZBNU1ZMmFRdE15VlFfSnFmV3RjNlpHMTRpWm5zQ2JieUxySzVmcy1VcmtnVnVJM0lFb2RXQmt1S2ZjOVdsbFk?oc=5",
       "published": "2026-10-15T07:00:00+00:00"
+    },
+    {
+      "headline": "REGULATION | Thailand Sets Start Date for Bitcoin, Ether ETF Rules with Licensed Custodians - BitKE",
+      "source": "BitKE",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOS21JRTJVUlY2VjVSVkNvTUFqbmdIWmpkZEZKRFdEVkh5djBVcmNPcEVLaF9hSnJmWml6SXJRS3pvd0xuazg1eFlJN3czaEJTdHAwcUloUHdwelhqOEJab3RXZThFRWpCLVVMVHhaMWlLQl9BVlkyTzlkVFYtUDZLT21ad0JYa0Vvb0E?oc=5",
+      "published": "2026-10-10T07:00:00+00:00"
     },
     {
       "headline": "Thailand SEC issues bitcoin and ether ETF rules set to take effect Oct. 16 - The Block",
