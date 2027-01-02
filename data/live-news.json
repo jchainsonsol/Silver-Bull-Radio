@@ -1,7 +1,13 @@
 {
-  "updated": "2027-01-01T23:55:09.575836+00:00",
+  "updated": "2027-01-02T04:50:38.718568+00:00",
   "refresh_minutes": 5,
   "items": [
+    {
+      "headline": "ChatGPT Examines Which Crypto Could Outperform Bitcoin Over the Next 5 Years - 24/7 Wall St.",
+      "source": "24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZkk3enl2SlVnY3N3U2c2blB0T1gyOHNTRFR5WDZ6V2YzM0RHRVRTQXR2WUVHQnJNMzltYmtsZmxrOTMtTVRTUTRMcm9DRi1RRnI5Mmo0QVJHT0ZxSlZ6VDNISmZBU1F2TUZKNEFzcUZZR1VTSnpWM0ktdFQ4dUJBZ2R3YTFDa1hjWHB2dEpnVkdmZS1mN1FhRkMxNzROWDBVX0JLRHBqaHNrNlVpeHRqbklBalNFU0d0Rk4tZFhLUGFEY3ktT3FJaUdxVGZEbndP?oc=5",
+      "published": "2026-12-29T16:19:00+00:00"
+    },
     {
       "headline": "Tokenization\u2019s breakout year? RWA milestones of 2026 - CoinGeek",
       "source": "CoinGeek",
@@ -31,6 +37,12 @@
       "source": "24/7 Wall St.",
       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQWG5tZGJBSDQ3QjBLSi14TXVJZmNiYVNVTjc4Mnk4TXRVNlpxclAxVkhpQWhxMDlTeUhUYnlEZ0xHVVRab1pCWFRLa2pBMU1mWDQ4RWtpR1lLQmJIZll2ZlFaa0Vpa2xvOTNQckhBeWdtdFVjS2dBUmpITjJ6clZNYWVZcEZZalZYeFpQSWI4Ry15bE5ZbU52YS0xWTQ5ZkJpUU4yNWVkaU5LaTRMWTZmcjh5ZTBXUktnNzA4c0llWk51QU5jZ1dhbUtYV2pmMGVBZnZZRTVxQm5CTEJwaHljbmZxckxQdlh5MmZQQ3FXWVJYOGNY?oc=5",
       "published": "2026-12-12T08:00:00+00:00"
+    },
+    {
+      "headline": "Nasdaq steps up tokenization push with plans for 2027 stock trading venue - TradingView",
+      "source": "TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMlhBOThFT3NtYmVweDNveWExMzdmM2FKdGM2bzJCbkZaaUdJTVgySGgxRV9KejA1SGpxX0NabFRkN05WaWJkRUZUX1BQLXdRNE9OQ2d0QnlNWWhSY3hKa2ZoTTBtdGdXM3NTazRsWGRKM19wSUFBUG8zVDZpYmpwZ1FQalVrbTZnU3IwSkNod2IzSlh0UmVNbGpNYmpubjJwNVprVlFEVVNvNzFSMXdiQTdzcGZjcXpaMjNfdW56N191ZWlzT3M5bE1pdXkxVW1XQUR3?oc=5",
+      "published": "2026-12-10T08:00:00+00:00"
     },
     {
       "headline": "Wall Street Just Got 3x Bitcoin ETFs After a Regulatory Loophole - Yahoo Finance",
@@ -141,6 +153,12 @@
       "published": "2026-10-15T07:00:00+00:00"
     },
     {
+      "headline": "REGULATION | Thailand Sets Start Date for Bitcoin, Ether ETF Rules with Licensed Custodians - BitKE",
+      "source": "BitKE",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOS21JRTJVUlY2VjVSVkNvTUFqbmdIWmpkZEZKRFdEVkh5djBVcmNPcEVLaF9hSnJmWml6SXJRS3pvd0xuazg1eFlJN3czaEJTdHAwcUloUHdwelhqOEJab3RXZThFRWpCLVVMVHhaMWlLQl9BVlkyTzlkVFYtUDZLT21ad0JYa0Vvb0E?oc=5",
+      "published": "2026-10-10T07:00:00+00:00"
+    },
+    {
       "headline": "Thailand SEC issues bitcoin and ether ETF rules set to take effect Oct. 16 - The Block",
       "source": "The Block",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOak1jTDlnVFhLMVM5cVN4QVJvNHFmdEtfMkZ2VTdHT1dSUURZa1ZHRDU1WUFTTjBwZ2dDRHRMR3cwODV5dGtmbEZ3M0xIVkcybXdZWS1lZEF6MlprMDUtMklKcWF1Tk9EZ0lqWUZ6Zm9uSVdWWDd3Zk9BbFZ2b0R0c241NGtubjRpeWxIallhdUlrT2prZ0NNZ3V0X25keXYyTEt5NXYwcHdqeXUxNnB3T2NWWGhxcHcwdjlKZEY5d1ZucDlKcnRvVEpxZw?oc=5",
@@ -168,12 +186,6 @@
       "headline": "Bitwise CIO Says Bitcoin, Ethereum, Solana and Chainlink Still Dominate, Flags Hyperliquid as Top Contender - BigGo Finance",
       "source": "BigGo Finance",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9SZXp2T1U3Mm1NVm9mVFRGQzRBT0ZkQlgtRmR5SDNfRHFiQWtZYzVrc1NhRnJueXdWXzFWUmUxTmpJUWNqTkM5M0I0aWk3UU9sMzdLQzUtY3gtREVLMVF4MzZGT1djU1k2OWx0S2NDM2VLVlZJTVE?oc=5",
-      "published": "2026-09-30T07:00:00+00:00"
-    },
-    {
-      "headline": "Best Altcoins to Buy in October 2026 Before the Next Crypto Rally - Bitcoin Foundation",
-      "source": "Bitcoin Foundation",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNSDBLaXhSUWxkek1LM3Z5a25uNWh6cWF5YklsUnl5Sk16VWxKLTN0Q0pUcVJSVUk3cmxFWGljQlRySE11NUtaa0ZreUZjMHZ2NjZHOGxnelBqVFlVTHdFOVZTT1V3UE5HMVdGa2RwZkZFRl9uMzJ4bEZ3UXhabDl0Z3pqUXlETlFRSmtPYVpRRHc3dWpDRzdlbTh2ejBxMjVua3ZFcmcxT3ZEX2Q0UE9j?oc=5",
       "published": "2026-09-30T07:00:00+00:00"
     },
     {
@@ -229,18 +241,6 @@
       "source": "PrimeXBT",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcWZaRnplRFRiZWZ3NlVUeDVuNktlYkJfbFZ0Y2pJeEZadmkwUmRWbnBHZUswVi1YXzJzWDBteEdVN2VQbG42QjhHZFBTcVJaU01LdWJ6V1NONGZ4Ykg1OXZyeGdJNHFuVXpTMnNCM1FZNVVRVk1NdnZpZzZJT1lIeDBnVGJvOEU4dTh2RVBTbkg4Vm1BWnhuUEpid2t5MVhP?oc=5",
       "published": "2026-08-27T07:00:00+00:00"
-    },
-    {
-      "headline": "Cboe seeks SEC nod for first US 3x bitcoin and ether ETFs - The Block",
-      "source": "The Block",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbzJVbzZPTi14NUUzaURFUE4ybEo4bm9zV3lOZjRVU3d6bUpvdXlpb2taZjJIYUczNHBUR2VGNFA3MUdyWDVuYnpsUlVvNWl4Y2NWVlNjTFhTVEdaWmJyeUxaRHM4WDdxeUpNZGRDWmU4RldJRXVTcVBwWEc3T2xFNkxXaGdySHBjVUpWUHNCdnpJUV8tOV8zWUFXT1RubVlKcEdNUXdJendsTUNKMjQzWXJIckRVUQ?oc=5",
-      "published": "2026-08-14T07:00:00+00:00"
-    },
-    {
-      "headline": "How does blockchain analytics support real-world asset tokenization? - Elliptic",
-      "source": "Elliptic",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM290Y0N1TGE4aWtYdGU1V0FvRDZqWWV5UGpmRFh5aEFqd3h3bVVCMFNZTVF1aFRDbnE0ZnFqS0dpZlNMQUlVYnpYa1dpTGhUa1VmelktS3MxRDhnVVk1SkQtME5JRDRCQzcwQklIemg1NWlTTGQtWUJvbDUzdUI2ekh0VnFmZkludHFYaEprMjFoajR0YWFoLXdDZ1pIZw?oc=5",
-      "published": "2026-07-30T15:00:32+00:00"
     }
   ]
 }
